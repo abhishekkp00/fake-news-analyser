@@ -1,0 +1,8 @@
+Fake News Detection Model
+==================================================
+
+Model: Multinomial NB
+Test Accuracy: 0.8365
+Test F1-Score: 0.8968
+Test Precision: 0.8538
+Test Recall: 0.9442
